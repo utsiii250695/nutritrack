@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      // GitHub Pages SPA redirect trick
+      // Stores the path in sessionStorage and redirects to /nutritrack/
+      const path = window.location.pathname.replace('/nutritrack', '') || '/'
+      sessionStorage.setItem('spa_redirect', path + window.location.search)
+      window.location.replace('/nutritrack/')
+    </script>
+  </head>
+  <body></body>
+</html>
